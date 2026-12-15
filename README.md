@@ -1,7 +1,7 @@
 ## Hi, I'm Mohamed-Ali ASRI
 
 Junior **Data Engineer / Data Analyst** based in Morocco (Rabat, Casablanca, Kenitra — open to remote).
-Completing an MSc in Big Data & Artificial Intelligence at Ibn Tofail University (thesis defense upcoming).
+Completing an MSc in Big Data & Artificial Intelligence at Ibn Tofail University.
 
 I build data pipelines and decision dashboards end to end: from source integration (SSIS, Python, Kafka, Spark)
 to KPIs and reports (SQL, DAX, Power BI), with tests and honest evaluation.
