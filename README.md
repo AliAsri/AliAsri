@@ -10,7 +10,7 @@ to KPIs and reports (SQL, DAX, Power BI), with tests and honest evaluation.
 
 | Project | What it shows |
 |---|---|
-| [evstereo](https://github.com/AliAsri/evstereo) | Master's thesis project: fast moving-object detection with stereo event cameras, INT8 U-Net and targeted stereo on CPU, 31 ms of compute per step |
+| [evstereo](https://github.com/AliAsri/evstereo) | Master's thesis project: fast moving-object detection with stereo event cameras, INT8 U-Net and targeted stereo on CPU, 23 ms of compute per step |
 | [greeniot_ma](https://github.com/AliAsri/greeniot_ma) | IoT lakehouse: Kafka, Spark Structured Streaming, Delta Lake on MinIO, MLflow, Streamlit |
 | [olist-bi-platform](https://github.com/AliAsri/olist-bi-platform) | Python ETL to a PostgreSQL star schema (99,441 orders), Power BI, inactivity scoring |
 | [stock-sentiment-streaming](https://github.com/AliAsri/stock-sentiment-streaming) | Kafka + Spark streaming, FinBERT API, PostgreSQL, Prometheus/Grafana |
